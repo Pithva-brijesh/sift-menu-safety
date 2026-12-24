@@ -1,0 +1,16 @@
+services:
+  sift:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      APP_DB_PATH: /app/state/menu_guard.sqlite3
+      LLM_CACHE_PATH: /app/state/llm_cache.sqlite3
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    volumes:
+      - sift-state:/app/state
+
+volumes:
+  sift-state:
