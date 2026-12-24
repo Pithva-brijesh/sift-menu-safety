@@ -189,12 +189,16 @@ def make_report(tags: list[Tag], mode: str = "rules-only") -> dict[str, Any]:
         by_restaurant[tag.restaurant]["total"] += 1
         by_restaurant[tag.restaurant]["review"] += not tag.auto_approved
         reasons.update(tag.review_reasons)
+    auto_approved = sum(tag.auto_approved and tag.source != "human" for tag in tags)
+    human_approved = sum(tag.auto_approved and tag.source == "human" for tag in tags)
     return {
         "mode": mode,
         "total": len(tags),
         "diet": dict(Counter(tag.diet for tag in tags)),
         "allergens": {key: dict(Counter(tag.allergens[key] for tag in tags)) for key in ALLERGENS},
-        "auto_approved": sum(tag.auto_approved for tag in tags),
+        "auto_approved": auto_approved,
+        "human_approved": human_approved,
+        "approved_total": auto_approved + human_approved,
         "needs_review": sum(not tag.auto_approved for tag in tags),
         "review_reasons": dict(sorted(reasons.items())),
         "by_restaurant": {key: dict(value) for key, value in sorted(by_restaurant.items())},
