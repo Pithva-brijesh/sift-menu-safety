@@ -1,0 +1,6650 @@
+{
+  "mode": "rules-only",
+  "total": 300,
+  "diet": {
+    "VEG": 221,
+    "NON_VEG": 48,
+    "EGG": 9,
+    "UNKNOWN": 22
+  },
+  "allergens": {
+    "nuts": {
+      "NOT_DETECTED": 207,
+      "MAY_CONTAIN": 49,
+      "CONTAINS": 30,
+      "UNKNOWN": 14
+    },
+    "dairy": {
+      "CONTAINS": 102,
+      "NOT_DETECTED": 168,
+      "MAY_CONTAIN": 16,
+      "UNKNOWN": 14
+    },
+    "gluten": {
+      "NOT_DETECTED": 193,
+      "CONTAINS": 85,
+      "MAY_CONTAIN": 8,
+      "UNKNOWN": 14
+    }
+  },
+  "auto_approved": 213,
+  "needs_review": 87,
+  "review_reasons": {
+    "CONTRADICTION": 8,
+    "EMPTY_OR_VAGUE": 14,
+    "HIDDEN_INGREDIENT": 65,
+    "UNKNOWN_DISH": 14
+  },
+  "by_restaurant": {
+    "Blue Courtyard": {
+      "total": 38,
+      "review": 11
+    },
+    "Copper Kettle": {
+      "total": 38,
+      "review": 11
+    },
+    "Juniper Tiffin": {
+      "total": 38,
+      "review": 11
+    },
+    "Market Lane Deli": {
+      "total": 31,
+      "review": 9
+    },
+    "Monsoon Table": {
+      "total": 38,
+      "review": 11
+    },
+    "Neem & Ember": {
+      "total": 41,
+      "review": 12
+    },
+    "Old Banyan Kitchen": {
+      "total": 38,
+      "review": 11
+    },
+    "The Saffron Window": {
+      "total": 38,
+      "review": 11
+    }
+  },
+  "tags": [
+    {
+      "dish_id": "D001",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D002",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D003",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D004",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D005",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D006",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D007",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D008",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D009",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D010",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D011",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D012",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D013",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D014",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D015",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D016",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D017",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D018",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D019",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D020",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D021",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D022",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D023",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D024",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D025",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D026",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D027",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D028",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D029",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D030",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D031",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D032",
+      "restaurant": "Neem & Ember",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D033",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D034",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D035",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D036",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D037",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D038",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D039",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Panir tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D040",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D041",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D042",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D043",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D044",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D045",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D046",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D047",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D048",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D049",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D050",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D051",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D052",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D053",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D054",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D055",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D056",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D057",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D058",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D059",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D060",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D061",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D062",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D063",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D064",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D065",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D066",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D067",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D068",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D069",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D070",
+      "restaurant": "Copper Kettle",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D071",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D072",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D073",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D074",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D075",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D076",
+      "restaurant": "Copper Kettle",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D077",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D078",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D079",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D080",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D081",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D082",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D083",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D084",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D085",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D086",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D087",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D088",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D089",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D090",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D091",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D092",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D093",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D094",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D095",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D096",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D097",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D098",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D099",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D100",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D101",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D102",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D103",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D104",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D105",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D106",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D107",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D108",
+      "restaurant": "Monsoon Table",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D109",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D110",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D111",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D112",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D113",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D114",
+      "restaurant": "Monsoon Table",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D115",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D116",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D117",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D118",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D119",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D120",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D121",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D122",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D123",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D124",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D125",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D126",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D127",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D128",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D129",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D130",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D131",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D132",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D133",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D134",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D135",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D136",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D137",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D138",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D139",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D140",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D141",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D142",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D143",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D144",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D145",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D146",
+      "restaurant": "The Saffron Window",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D147",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D148",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D149",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D150",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D151",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D152",
+      "restaurant": "The Saffron Window",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D153",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D154",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D155",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D156",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D157",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D158",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D159",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D160",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D161",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D162",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D163",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D164",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D165",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D166",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D167",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D168",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D169",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D170",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D171",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D172",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D173",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D174",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D175",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D176",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D177",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D178",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D179",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D180",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D181",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D182",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D183",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D184",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D185",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D186",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D187",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D188",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D189",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D190",
+      "restaurant": "Juniper Tiffin",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D191",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D192",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D193",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D194",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D195",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D196",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D197",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D198",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D199",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D200",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D201",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D202",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D203",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D204",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D205",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D206",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D207",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D208",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D209",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D210",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D211",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D212",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D213",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D214",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D215",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D216",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D217",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D218",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D219",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D220",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D221",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D222",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D223",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D224",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D225",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D226",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D227",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D228",
+      "restaurant": "Old Banyan Kitchen",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D229",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D230",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D231",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D232",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D233",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D234",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D235",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D236",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D237",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D238",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D239",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D240",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D241",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D242",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D243",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D244",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D245",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D246",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D247",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D248",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D249",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D250",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D251",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D252",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D253",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D254",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D255",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D256",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D257",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D258",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D259",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D260",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "House special bowl",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D261",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Daily special",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "UNKNOWN",
+        "dairy": "UNKNOWN",
+        "gluten": "UNKNOWN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "EMPTY_OR_VAGUE",
+        "UNKNOWN_DISH"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D262",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Lassi",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "dahi",
+          "lassi"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D263",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Rava dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "suji",
+          "rava"
+        ]
+      }
+    },
+    {
+      "dish_id": "D264",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Fish curry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D265",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Marzipan tart",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "almond",
+          "marzipan"
+        ],
+        "dairy": [],
+        "gluten": [
+          "wheat",
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D266",
+      "restaurant": "Blue Courtyard",
+      "dish_name": "Pesto sandwich",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "pesto"
+        ],
+        "dairy": [
+          "cheese"
+        ],
+        "gluten": [
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D267",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D268",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D269",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D270",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Kaju curry",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "CONTRADICTION"
+      ],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D271",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Shahi paneer",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "shahi"
+        ],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D272",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Makhani dal",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "makhani"
+        ],
+        "dairy": [
+          "makhani"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D273",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Aloo paratha",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "paratha",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D274",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Chana masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D275",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Chicken tikka",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "yogurt"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D276",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Mutton keema",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D277",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Machli fry",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D278",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Jhinga masala",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D279",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Veg kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "MAY_CONTAIN",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "kofta"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D280",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Malai kofta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "kofta"
+        ],
+        "dairy": [
+          "paneer",
+          "malai"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D281",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Gulab jamun",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "nuts"
+        ],
+        "dairy": [
+          "khoya"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D282",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Kaju katli",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "CONTAINS",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [
+          "cashew",
+          "kaju"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D283",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Naan",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "butter"
+        ],
+        "gluten": [
+          "maida",
+          "naan",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D284",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Tandoori roti",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "atta",
+          "roti",
+          "wheat",
+          "bread"
+        ]
+      }
+    },
+    {
+      "dish_id": "D285",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Samosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pastry"
+        ]
+      }
+    },
+    {
+      "dish_id": "D286",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Eggless chocolate cake",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": [
+          "flour"
+        ]
+      }
+    },
+    {
+      "dish_id": "D287",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Chocolate cake",
+      "diet": "UNKNOWN",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "cream"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D288",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Vegan butter pasta",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "pasta"
+        ]
+      }
+    },
+    {
+      "dish_id": "D289",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Eggplant masala",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D290",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Coconut rice",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D291",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Nutmeg chai",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "milk"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D292",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Water chestnut salad",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D293",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Soya chaap",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D294",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Mock chicken roll",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "CONTAINS"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "roti",
+          "wheat"
+        ]
+      }
+    },
+    {
+      "dish_id": "D295",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Kuttu dosa",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D296",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Hing aloo",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "MAY_CONTAIN"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": [
+          "hing"
+        ]
+      }
+    },
+    {
+      "dish_id": "D297",
+      "restaurant": "Market Lane Deli",
+      "dish_name": "Oats porridge",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D298",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Paneer tikka",
+      "diet": "VEG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "CONTAINS",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [
+          "paneer"
+        ],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D299",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Murgh biryani",
+      "diet": "NON_VEG",
+      "allergens": {
+        "nuts": "MAY_CONTAIN",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": false,
+      "review_reasons": [
+        "HIDDEN_INGREDIENT"
+      ],
+      "evidence": {
+        "nuts": [
+          "biryani"
+        ],
+        "dairy": [],
+        "gluten": []
+      }
+    },
+    {
+      "dish_id": "D300",
+      "restaurant": "Neem & Ember",
+      "dish_name": "Anda bhurji",
+      "diet": "EGG",
+      "allergens": {
+        "nuts": "NOT_DETECTED",
+        "dairy": "NOT_DETECTED",
+        "gluten": "NOT_DETECTED"
+      },
+      "source": "rule",
+      "auto_approved": true,
+      "review_reasons": [],
+      "evidence": {
+        "nuts": [],
+        "dairy": [],
+        "gluten": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": "1",
+  "allergens": {
+    "nuts": {"contains": ["almond", "almonds", "badam", "cashew", "kaju", "pista", "pistachio", "akhrot", "walnut", "walnuts", "groundnut", "peanut", "peanuts", "nuts", "praline", "pesto", "marzipan"]},
+    "dairy": {"contains": ["paneer", "ghee", "makhan", "malai", "dahi", "curd", "khoya", "mawa", "chaas", "lassi", "cream", "cheese", "milk", "butter", "yogurt"]},
+    "gluten": {"contains": ["maida", "atta", "gehun", "suji", "rava", "naan", "roti", "paratha", "seitan", "soy sauce", "wheat", "barley", "flour", "bread", "pasta", "pastry"]}
+  },
+  "diet": {
+    "egg": ["egg", "eggs", "anda", "mayonnaise", "omelette"],
+    "non_veg": ["murgh", "chicken", "gosht", "mutton", "keema", "machli", "fish", "jhinga", "prawn", "shrimp", "gelatin", "fish sauce", "oyster sauce"]
+  },
+  "hidden_ingredients": {
+    "korma": [{"allergens": ["nuts", "dairy"], "reason": "Korma sauce may contain cashew and dairy."}],
+    "shahi": [{"allergens": ["nuts", "dairy"], "reason": "Shahi gravy often contains nuts and dairy."}],
+    "makhani": [{"allergens": ["nuts", "dairy"], "reason": "Makhani sauce may contain cashew and dairy."}],
+    "kofta": [{"allergens": ["nuts", "dairy"], "reason": "Kofta filling or gravy may contain nuts and dairy."}],
+    "biryani": [{"allergens": ["nuts"], "reason": "Biryani garnish may contain nuts."}],
+    "mithai": [{"allergens": ["nuts", "dairy"], "reason": "Mithai may contain nuts and dairy."}],
+    "cake": [{"allergens": ["dairy"], "reason": "Cake may contain dairy."}],
+    "hing": [{"allergens": ["gluten"], "reason": "Hing may be blended with wheat flour."}],
+    "dessert": [{"allergens": ["nuts", "dairy"], "reason": "Desserts may contain nuts and dairy."}]
+  },
+  "hidden_diet": [{"term": "cake", "unless": "eggless", "reason": "Cake may contain egg unless marked eggless."}]
+}
